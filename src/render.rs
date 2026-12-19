@@ -225,7 +225,7 @@ fn prepare_site_structure(
         let nav_entry = liquid::object!({
             "name": name,
             "url" : if contains_markdown_in_dir(&entry) { url.as_os_str().to_str().unwrap().to_owned() } else { String::new() },
-            "menu_cmd" : menu_cmd.to_string().clone(),
+            "menu_cmd" : menu_cmd.to_string(),
             "level_depth" : level_depth,
         });
         nav_entries.push(liquid::model::Value::Object(nav_entry));
